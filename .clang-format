@@ -1,0 +1,25 @@
+BasedOnStyle: LLVM
+
+IndentWidth: 4
+ColumnLimit: 100
+
+# Braces: readable but not overly vertical
+BreakBeforeBraces: Attach
+
+# Pointers: consistent and explicit
+PointerAlignment: Left
+
+# Avoid overly compressed logic
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Empty
+
+# Keep structure visible
+BinPackArguments: false
+BinPackParameters: false
+
+# Spacing clarity
+SpaceBeforeParens: ControlStatements
+
+# Keep diffs clean
+SortIncludes: true
